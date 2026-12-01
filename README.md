@@ -1,1 +1,0 @@
-# DS-placement-training
