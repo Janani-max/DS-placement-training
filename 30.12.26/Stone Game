@@ -1,0 +1,45 @@
+class Solution {
+    public boolean stoneGame(int[] piles) {
+    int firstsum = 0;
+    int secondsum = 0;    
+    int i = 0;
+    int j = piles.length - 1;
+    int count = 0;
+    while(i <= j)
+    {
+        if(count % 2 == 0)
+        {
+            if(piles [i] > piles [j])
+            {
+                firstsum = piles[i];
+                i++;
+            }
+            else
+            {
+                firstsum = piles[j];
+                j--;
+            }
+        }
+
+        else
+        {
+           if(piles [i] > piles [j])
+            {
+                secondsum = piles[i];
+                i++;
+            }
+            else
+            {
+                secondsum = piles[j];
+                j--;
+            }
+        }
+    }
+
+    if(firstsum > secondsum)
+    {
+        return true;
+    }
+    return false;
+    }
+}
